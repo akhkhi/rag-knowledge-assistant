@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Explain the Layer 2 blockchain architecture used in the project",
+    "expected_section": "Architecture"
+  },
+  {
+    "question": "Why was Layer 2 chosen instead of Layer 1?",
+    "expected_section": "Design Decisions"
+  },
+  {
+    "question": "How are off-chain transactions verified?",
+    "expected_section": "Transaction Flow"
+  },
+  {
+    "question": "What security risks are discussed in the system?",
+    "expected_section": "Security Analysis"
+  }
+]
